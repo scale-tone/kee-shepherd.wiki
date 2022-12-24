@@ -20,3 +20,11 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ![use-env-variables](https://user-images.githubusercontent.com/5447190/209450496-02e71834-b8af-4359-ae30-3c4fce2c0f2e.gif)
 
+## Using GitHub Codespaces Secrets
+
+![codespaces-secret-client](https://user-images.githubusercontent.com/5447190/209450643-cffd5758-8bbc-4081-b19d-64479cf1e947.gif)
+
+## Using Azure Key Vault client
+
+![use-keyvault-client](https://user-images.githubusercontent.com/5447190/209450603-daed392e-ae91-4934-a904-30ee58c04286.gif)
+
