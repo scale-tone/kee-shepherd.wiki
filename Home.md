@@ -20,6 +20,10 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ![use-env-variables](https://user-images.githubusercontent.com/5447190/209450496-02e71834-b8af-4359-ae30-3c4fce2c0f2e.gif)
 
+## Generate Azure DevOps Personal Access Token and put it straight into Azure Key Vault
+
+![generate-ado-pat](https://user-images.githubusercontent.com/5447190/209451510-5498ba37-5c8f-4892-940e-b56587bc5ec5.gif)
+
 ## Using GitHub Codespaces Secrets
 
 ![codespaces-secret-client](https://user-images.githubusercontent.com/5447190/209450643-cffd5758-8bbc-4081-b19d-64479cf1e947.gif)
