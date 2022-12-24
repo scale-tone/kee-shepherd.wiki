@@ -1,6 +1,22 @@
 A set of short videos to demonstrate KeeShepherd's typical use cases.
 
-## Install from [VsCode Marketplace](https://marketplace.visualstudio.com/items?itemName=kee-shepherd.kee-shepherd-vscode) and setup local metadata storage.
+## Install from [VsCode Marketplace](https://marketplace.visualstudio.com/items?itemName=kee-shepherd.kee-shepherd-vscode) and setup local metadata storage
 
 ![setup](https://user-images.githubusercontent.com/5447190/209450322-c142b3ae-3aaa-4f19-a819-7446bb6ca14b.gif)
+
+## Insert a Managed Secret via code completion
+
+![insert-managed-secret-via-code-completion](https://user-images.githubusercontent.com/5447190/209450389-3d5a8c6f-1737-4421-b477-e56a62a56fd3.gif)
+
+## Put a secret into Azure Key Vault and register it as Managed
+
+![put-into-keyvault](https://user-images.githubusercontent.com/5447190/209450438-fd35b044-3abc-4631-90bb-bbb82fc5fdf2.gif)
+
+## Stash/unstash secrets
+
+![stash-unstash](https://user-images.githubusercontent.com/5447190/209450470-026ae51c-51e1-4674-971e-8d2b4d410a26.gif)
+
+## Open Terminal window with secrets mounted as Env Variables
+
+![use-env-variables](https://user-images.githubusercontent.com/5447190/209450496-02e71834-b8af-4359-ae30-3c4fce2c0f2e.gif)
 
