@@ -22,7 +22,7 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ## Generate [Azure DevOps Personal Access Token](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=Windows) and put it straight into Azure Key Vault
 
-![generate-ado-pat](https://user-images.githubusercontent.com/5447190/209451510-5498ba37-5c8f-4892-940e-b56587bc5ec5.gif)
+![create-ado-pat](https://user-images.githubusercontent.com/5447190/210536697-da8e5774-3691-418c-a0f9-20880c81890a.gif)
 
 ## Using GitHub Codespaces Secrets
 
