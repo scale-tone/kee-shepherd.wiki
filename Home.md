@@ -10,7 +10,7 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ## Put a secret into Azure Key Vault and register it as Managed
 
-![put-into-keyvault](https://user-images.githubusercontent.com/5447190/209450438-fd35b044-3abc-4631-90bb-bbb82fc5fdf2.gif)
+![put-into-keyvault-as-managed](https://user-images.githubusercontent.com/5447190/210511893-870cd5f9-65e5-497f-bf2d-7d76aa9093f3.gif)
 
 ## Stash/unstash secrets
 
