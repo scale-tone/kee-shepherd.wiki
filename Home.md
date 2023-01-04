@@ -24,9 +24,9 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ![create-ado-pat](https://user-images.githubusercontent.com/5447190/210536697-da8e5774-3691-418c-a0f9-20880c81890a.gif)
 
-## Using GitHub Codespaces Secrets
+## Create and use GitHub Codespaces Secrets
 
-![codespaces-secret-client](https://user-images.githubusercontent.com/5447190/209450643-cffd5758-8bbc-4081-b19d-64479cf1e947.gif)
+![use-github-secrets](https://user-images.githubusercontent.com/5447190/210539932-67e8da4e-f3e6-4165-a818-52cbce74c3f4.gif)
 
 ## Using Azure Key Vault client
 
