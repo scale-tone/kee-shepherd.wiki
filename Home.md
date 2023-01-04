@@ -16,9 +16,9 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ![stash-unstash](https://user-images.githubusercontent.com/5447190/210525059-11ce49e0-d469-4272-98ad-268bc8dd9bb5.gif)
 
-## Open Terminal window with secrets mounted as Env Variables
+## Use Secret Shortcuts and Open Terminal window with them mounted as Env Variables
 
-![use-env-variables](https://user-images.githubusercontent.com/5447190/209450496-02e71834-b8af-4359-ae30-3c4fce2c0f2e.gif)
+![create-shortcuts-and-open-terminal](https://user-images.githubusercontent.com/5447190/210532826-57ded897-3495-41e9-baf5-0cdfd67260f1.gif)
 
 ## Generate [Azure DevOps Personal Access Token](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=Windows) and put it straight into Azure Key Vault
 
