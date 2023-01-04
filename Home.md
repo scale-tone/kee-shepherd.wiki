@@ -6,7 +6,7 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ## Insert a Managed Secret via code completion
 
-![insert-managed-secret-via-code-completion](https://user-images.githubusercontent.com/5447190/209450389-3d5a8c6f-1737-4421-b477-e56a62a56fd3.gif)
+![insert-managed-via-code-completion](https://user-images.githubusercontent.com/5447190/210508995-c668501b-460a-4dfd-a2cd-166b9caa4716.gif)
 
 ## Put a secret into Azure Key Vault and register it as Managed
 
