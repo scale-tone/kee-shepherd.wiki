@@ -28,7 +28,7 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ![use-github-secrets](https://user-images.githubusercontent.com/5447190/210539932-67e8da4e-f3e6-4165-a818-52cbce74c3f4.gif)
 
-## Using Azure Key Vault client
+## Use Azure Key Vault client
 
-![use-keyvault-client](https://user-images.githubusercontent.com/5447190/209450603-daed392e-ae91-4934-a904-30ee58c04286.gif)
+![use-key-vault](https://user-images.githubusercontent.com/5447190/210541345-809a597b-9240-48f7-92d2-962051ecae2e.gif)
 
