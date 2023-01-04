@@ -14,7 +14,7 @@ A set of short videos to demonstrate KeeShepherd's typical use cases.
 
 ## Stash/unstash secrets
 
-![stash-unstash](https://user-images.githubusercontent.com/5447190/209450470-026ae51c-51e1-4674-971e-8d2b4d410a26.gif)
+![stash-unstash](https://user-images.githubusercontent.com/5447190/210525059-11ce49e0-d469-4272-98ad-268bc8dd9bb5.gif)
 
 ## Open Terminal window with secrets mounted as Env Variables
 
