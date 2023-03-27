@@ -16,3 +16,10 @@ In its Metadata Storage KeeShepherd only stores the following:
 You can choose where to store Metadata Storage. Current options are:
 * Locally, in form of JSON files (in `C:\Users\my-login\AppData\Roaming\Code\User\globalStorage\kee-shepherd.kee-shepherd-vscode` on Windows) - more secure, yet not shareable across machines.
 * In a dedicated Azure Table - shareable across machines/team members, yet it's then your job to control who has access to that table.
+
+
+#### Q: What random generator KeeShepherd uses to generate secrets?
+
+**A: [Libsodium's randombytes_uniform()](https://libsodium.gitbook.io/doc/generating_random_data#usage).**
+
+   [Code is here](https://github.com/scale-tone/kee-shepherd/blob/main/kee-shepherd-vscode/src/tree-views/TreeViewBase.ts#L73).
